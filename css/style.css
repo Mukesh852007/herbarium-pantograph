@@ -43,8 +43,6 @@ body {
   position: relative;
   width: min(100%, calc((100dvh - 2 * var(--viewport-padding)) * 16 / 9));
   aspect-ratio: 16 / 9;
-  max-width: 1280px;
-  max-height: 720px;
   border: 1px solid rgba(184, 147, 82, 0.55);
   border-radius: 4px;
   background-color: #f3ede0;
