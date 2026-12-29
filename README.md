@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Herbarium Pantograph
 
 ## Phase 1 — Project Foundation
@@ -32,3 +33,6 @@ herbarium pantograph/
 ### Running Locally
 
 Open `index.html` directly in a modern browser, or serve the folder over HTTP (for example, `python -m http.server 8000` and visit `http://localhost:8000`).
+=======
+# herbarium-pantograph
+>>>>>>> 251d2938bffeb244b973e3331e3ab3b376e60293
