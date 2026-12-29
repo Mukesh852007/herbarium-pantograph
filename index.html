@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Herbarium Pantograph — Phase 1 project foundation with a 1280×720 logical HTML5 canvas.">
+  <title>Herbarium Pantograph</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="game-shell" aria-label="Herbarium Pantograph">
+    <div id="game-container" role="application" aria-label="Game canvas (1280 by 720 logical resolution)">
+      <canvas id="game-canvas" width="1280" height="720" tabindex="0">
+        Your browser does not support the HTML5 canvas element.
+      </canvas>
+    </div>
+
+    <noscript>
+      <p class="noscript-message">JavaScript is required to initialize the Herbarium Pantograph canvas.</p>
+    </noscript>
+  </main>
+
+  <!-- Ordered scripts work over both local file:// and HTTP servers -->
+  <script src="js/config.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
